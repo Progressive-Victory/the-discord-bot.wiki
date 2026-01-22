@@ -1,19 +1,21 @@
-PVBot primarily is built to give users access to commands.
+PVBot primarily is built to give users access to commands as well as context menus.
+
+# Commands
 
 Commands help users interact with the server and manage its members. The following are the existing commands
 
-# state
+## state
 
 State lead tools. This command has two subcommands:
 
 - ping - Allows our state leads to ping members' state roles
 - members - Gets a list of all members with a specified role
 
-# feedback
+## feedback
 
 Directs members to the [GitHub issues](https://github.com/Progressive-Victory/the-discord-bot/issues) page to submit feedback and report bugs.
 
-# warn
+## warn
 
 Moderation tools. This command has four subcommands:
 
@@ -22,7 +24,7 @@ Moderation tools. This command has four subcommands:
 - remove - Remove an existing warning
 - view - Gets a filterable list of all warnings
 
-# settings
+## settings
 
 Admin tools for managing the server structure. This command has four subcommands:
 
@@ -31,18 +33,18 @@ Admin tools for managing the server structure. This command has four subcommands
 - welcome channel - Configure which channel to send join logs to
 - logging channels - Configure which channels logs are sent to
 
-# timeout
+## timeout
 
 Moderation tool to timeout a user for a specified duration.
 
-# state-admin
+## state-admin
 
 Admin tools for managing the server structure for states. This command has two subcommands:
 
 - team set - Set a state's team channel and role
 - set - Set a state's channel and role
 
-# mute
+## mute
 
 Moderation tool to mute a user for a specified duration.
 
