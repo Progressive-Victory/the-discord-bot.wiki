@@ -1,1 +1,1 @@
-(General FAQ likely for usage)
+(Questions that are general or for usage of the bot)
