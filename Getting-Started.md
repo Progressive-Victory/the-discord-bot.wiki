@@ -1,3 +1,8 @@
+# Contents
+1. [Installation](https://github.com/Progressive-Victory/the-discord-bot/wiki/Getting-Started/#installation)
+2. [Running the Bot](https://github.com/Progressive-Victory/the-discord-bot/wiki/Getting-Started/#running-the-bot)
+3. [Building the Documentation](https://github.com/Progressive-Victory/the-discord-bot/wiki/Getting-Started/#building-the-documentation)
+
 # Installation
 
 To get started we recommend you install the following software:
