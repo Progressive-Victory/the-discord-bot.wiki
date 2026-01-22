@@ -1,3 +1,5 @@
+<img width="1128" height="191" alt="image" src="https://github.com/user-attachments/assets/51fd49dd-ebac-4fc5-92b9-ec6be8781510" />
+
 1. [What Is PVBot?](https://github.com/Progressive-Victory/the-discord-bot/wiki/#what-is-pvbot)
 2. [What Is PVBot for?](https://github.com/Progressive-Victory/the-discord-bot/wiki/#what-is-pvbot-for)
 3. [What Problem Does PVBot solve?](https://github.com/Progressive-Victory/the-discord-bot/wiki/#what-problem-does-pvbot-solve)
