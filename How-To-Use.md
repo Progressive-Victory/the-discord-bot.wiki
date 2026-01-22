@@ -1,8 +1,8 @@
 # Contents
-1. [General Commands]()
-2. [State Commands]()
-3. [Moderation Commands]()
-4. [Admin Commands]()
+1. [General Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-To-Use#general-commands)
+2. [State Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-To-Use#state-commands)
+3. [Moderation Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-To-Use#moderation-commands)
+4. [Admin Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-To-Use#admin-commands)
 
 PVBot primarily is built to give users access to chat commands and context menus. Commands help users interact with the server and manage its members. The following are the existing commands
 
