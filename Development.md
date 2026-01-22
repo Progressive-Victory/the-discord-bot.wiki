@@ -1,15 +1,24 @@
-(What considerations to have when developing)
+Guide on developing the bot
 
 # Languages
 You should know the following to work on the bot.
 * [NodeJS](https://www.geeksforgeeks.org/nextjs/nextjs-tutorial/)
 * [DiscordJS](https://discordjs.guide/legacy)
 
+# Commands
 (Common structures and how to work make things of those structures)
- - (Chat Commands)
- - (Context Menu Commands)
- - (Permission specific commands)
- - (API interaction)
+
+## Chat Commands
+(How to make a basic chat command)
+
+## Context Menu Commands
+(How to make a basic context menu command)
+
+## Permission specific commands
+(How to make commands that is only usable by a certain group)
+
+## API interaction
+(How to make commands that need information from the database)
 
 (Inheritance structure)
  - (What things can be inherited and what the parent functions may provide)
