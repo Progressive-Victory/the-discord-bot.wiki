@@ -20,4 +20,5 @@ PVBot is specifically designed for:
 
 # How Does PVBot Accomplish Its Goals?
 (Explain the flow of PVBot)
-[How It Works](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-it-Works) for more details
+
+Check out [How It Works](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-it-Works) for more details
