@@ -4,10 +4,13 @@
 4. [How Does PVBot Accomplish Its Goals?](https://github.com/Progressive-Victory/the-discord-bot/wiki/_new#what-problem-does-pvbot-solve)
 
 # What Is PVBot?
-(Give short overview of what PVBot does. What is its pitch?)
+PVBot is a discord bot that supports operations in the Progressive Victory Discord Server. To join, sign up on the [website](https://www.progressivevictory.win/volunteer).
 
 # What Is PVBot for?
-(Give specific categories of the functions of PVBot) 
+PVBot is specifically designed for:
+* Moderation
+* Guild Event Tracking
+* Expanding user functionality
 
 # What Problem Does PVBot solve?
 (Explain the problem)
