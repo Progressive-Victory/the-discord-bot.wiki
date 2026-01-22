@@ -1,8 +1,10 @@
 # Contents
 1. [Languages](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#languages)
-2. 
-3. 
-
+2. [Commands Overview](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#commands-overview)
+3. [Chat Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#chat-commands)
+4. [Context Menu Commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#context-menu-commands)
+5. [Permission specific commands](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#permission-specific-commands)
+6. [API interaction](https://github.com/Progressive-Victory/the-discord-bot/wiki/Development#api-interaction)
 
 Guide on developing the bot
 
