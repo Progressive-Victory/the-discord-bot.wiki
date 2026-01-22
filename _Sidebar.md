@@ -5,4 +5,4 @@
 * [How To Use](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-To-Use)
 * [Configuration](https://github.com/Progressive-Victory/the-discord-bot/wiki/Configuration)
 * [FAQ : General](https://github.com/Progressive-Victory/the-discord-bot/wiki/FAQ%20:%20General)
-* [FAQ : Operational](https://github.com/Progressive-Victory/the-discord-bot/wiki/FAQ%20:%Development)
+* [FAQ : Development](https://github.com/Progressive-Victory/the-discord-bot/wiki/FAQ-:-Development)
