@@ -15,4 +15,4 @@
 
 # How Does PVBot Accomplish Its Goals?
 (Explain the flow of PVBot)
-(Link to "How does it Work?" Architecture and stuffs)
+[How It Works](https://github.com/Progressive-Victory/the-discord-bot/wiki/How-it-Works) for more details
