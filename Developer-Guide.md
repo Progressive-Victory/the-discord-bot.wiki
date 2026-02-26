@@ -14,6 +14,8 @@ Developers can gain access to the dev discord by asking a tech department lead.
 
 Otherwise, the dev discord is also accessible by logging into your discord account on the dev `the-website` at https://devapi.progressivevictory.win/
 
+You will receive an invitation shortly after signing in.
+
 ## Connecting to `the-api`
 If making changes to `the-api`, commonly done with projects relating to authentication, permissions, and user data CRUD, you will want to connect to an instance of `the-api` with your changes.
 
